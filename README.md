@@ -1,6 +1,9 @@
 # Relay | IT service desk simulator
 
-**Louis Yeung · Portfolio project · V2.3**  
+**Louis Yeung · Portfolio project · V2.3**
+
+[![Try Relay Live Demo](https://img.shields.io/badge/Try%20Relay-Live%20Demo-3451DB?style=for-the-badge)](https://louis00650.github.io/relay-ai-service-desk-HelpDeskToolDemo/)
+
 [Product tour with screenshots](PRODUCT_TOUR.md) · [AI integration plan](AI_ROADMAP.md) · [Browser tests](TEST_CASES.md)
 
 When Blender crashes twice, should IT have to solve the same problem twice? Relay shows how one technician’s verified fix can become a guide for the next employee. If the guide fails, the employee can pass the findings to IT without starting over.
@@ -12,7 +15,7 @@ I designed the support scenarios, decided where human approval was needed and te
 
 ## Try the demo in two minutes
 
-Download and extract the project, then open `index.html` in a browser. No setup, credentials or API key required. Use fictional details only. Stay in the same tab so the second case can use the first case’s guide.
+[Open the live demo](https://louis00650.github.io/relay-ai-service-desk-HelpDeskToolDemo/) or run `index.html` offline from the extracted project folder. No setup, credentials or API key required. Use fictional details only. Stay in the same tab so the second case can use the first case’s guide.
 
 1. **Diagnose.** Choose **Login as User → Start walkthrough → Run simulated test**. A clean profile works. The usual profile crashes. Relay flags a possible extension issue.
 2. **Escalate.** Choose **Create ticket → Review as Admin → Simulate fix & verify**. Open **Knowledge** to see the draft linked to the original ticket.
