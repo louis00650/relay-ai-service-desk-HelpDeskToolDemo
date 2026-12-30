@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" fill="none">
+<defs>
+<linearGradient id="face" x2="1" y2="1"><stop stop-color="#88f9ec"/><stop offset=".48" stop-color="#3382fe"/><stop offset="1" stop-color="#6846fa"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#5ac9ff"/><stop offset=".5" stop-color="#3553ee"/><stop offset=".51" stop-color="#212fc0"/><stop offset="1" stop-color="#6e69ff"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="#92b6ff" opacity=".35"/></pattern>
+<radialGradient id="glow"><stop stop-color="#395ffd" stop-opacity=".65"/><stop offset="1" stop-color="#2843cb" stop-opacity="0"/></radialGradient>
+<g id="layer">
+<path d="M163 134v16q0 8 11 14l130 70q16 9 32 0l130-70q11-6 11-14v-16Z" fill="url(#edge)" stroke="#97cdff"/>
+<path d="M174 121 304 51q16-9 32 0l130 70q22 12 0 24l-130 70q-16 9-32 0l-130-70q-22-12 0-24Z" fill="url(#face)" stroke="#bdfcff" stroke-width="2"/>
+</g>
+<g id="point"><circle r="11" fill="#59e5ee" opacity=".17"/><circle r="4" fill="#77fff4"/></g>
+</defs>
+<ellipse cx="320" cy="165" rx="312" ry="170" fill="url(#glow)"/>
+<path fill="url(#dots)" d="M0 10h640v320H0z"/>
+<g stroke="#7395ff" stroke-width="1.4"><path d="M34 148h76l89 49m404-62h-48l-104 60M77 255h93l75-44m177 5 89 52h87M112 54l140 78m290-82-139 76M206 299l55-41m174 45-65-49"/>
+<path opacity=".6" d="M4 112h103l89 46m437 11h-66l-80 44h-60M22 281h138l50-30m423 44h-95l-90-49"/></g>
+<use href="#point" x="34" y="148"/><use href="#point" x="603" y="135"/><use href="#point" x="112" y="54"/><use href="#point" x="542" y="50"/><use href="#point" x="206" y="299"/><use href="#point" x="435" y="303"/><use href="#point" x="77" y="255"/><use href="#point" x="598" y="268"/>
+<use href="#layer" y="79" opacity=".46"/><use href="#layer" y="39" opacity=".76"/><use href="#layer"/>
+<g transform="matrix(1 .52 -1 .52 320 133)" stroke="white" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path d="M-47-29h60q34 0 34 28T13 27h-60m22-22-22 22 22 22"/></g>
+</svg>
